@@ -1,5 +1,3 @@
-
-
 public class Search2DMatrix {
     public static void main(String[] args) {
 
@@ -9,7 +7,7 @@ public class Search2DMatrix {
             {13, 15, 17}
         };
 
-        int target = 9;
+        int target =11 ;
         boolean found = false;
 
         for (int i = 0; i < matrix.length; i++) {
