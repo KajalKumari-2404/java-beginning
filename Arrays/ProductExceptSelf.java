@@ -2,7 +2,7 @@
 public class ProductExceptSelf {
     public static void main(String[] args) {
 
-        int[] nums = {2, 3, 4};
+        int[] nums = {1, 3, 4};
         int n = nums.length;
 
         int[] result = new int[n];
