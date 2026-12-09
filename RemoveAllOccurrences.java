@@ -12,4 +12,3 @@ public class RemoveAllOccurrences {
         System.out.println(s);
     }
 }
-
