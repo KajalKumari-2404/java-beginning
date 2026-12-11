@@ -1,5 +1,4 @@
 
-
 public class KMPAlgorithm {
     public static void main(String[] args) {
 
