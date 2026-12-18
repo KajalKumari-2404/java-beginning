@@ -1,4 +1,3 @@
-
 public class AllocateMinimumPages {
 
     static int allocate(int[] arr, int m) {
