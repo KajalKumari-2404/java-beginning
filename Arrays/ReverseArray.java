@@ -56,14 +56,24 @@
 // }
 
 
-public class MaximumArray {
+// public class MaximumArray {
+//     public static void main(String[] args) {
+//         int[] arr = {10, 50, 20, 80, 30};
+//         int max = arr[0];
+
+//         for (int n : arr)
+//             if (n > max) max = n;
+
+//         System.out.println(max);
+//     }
+// }
+
+
+public class ReverseArray {
     public static void main(String[] args) {
-        int[] arr = {10, 50, 20, 80, 30};
-        int max = arr[0];
+        int[] arr = {1, 2, 3, 4, 5};
 
-        for (int n : arr)
-            if (n > max) max = n;
-
-        System.out.println(max);
+        for (int i = arr.length - 1; i >= 0; i--)
+            System.out.print(arr[i] + " ");
     }
 }
