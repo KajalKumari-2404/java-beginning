@@ -9,3 +9,4 @@ public class AverageArray {
         System.out.println("Average: " + (double) sum / arr.length);
     }
 }
+
